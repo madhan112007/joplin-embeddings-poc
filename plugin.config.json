@@ -1,0 +1,14 @@
+{
+  "id": "io.github.rag-poc",
+  "name": "RAG PoC",
+  "version": "1.0.0",
+  "description": "Local-first RAG system proof of concept",
+  "author": "PoC Author",
+  "homepage": "",
+  "keywords": ["rag", "ai", "search"],
+  "categories": [],
+  "icons": [],
+  "app": {
+    "minVersion": "2.13"
+  }
+}

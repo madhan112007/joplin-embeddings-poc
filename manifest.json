@@ -1,0 +1,10 @@
+{
+  "manifest_version": 1,
+  "id": "io.github.rag-poc",
+  "app_min_version": "2.13",
+  "name": "RAG PoC",
+  "description": "Local-first RAG system proof of concept",
+  "version": "1.0.0",
+  "author": "PoC Author",
+  "homepage_url": ""
+}
